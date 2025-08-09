@@ -1,0 +1,6 @@
+每次產出檔案前, 先完成input.json裡面的內容
+並依序產出image_00~images_04 共五張圖
+
+images_00 : 粉專透明度與概況
+images_01 : 粉專首頁
+image_02~images_04 : 重要相關社群平台截圖

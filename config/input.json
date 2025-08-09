@@ -1,0 +1,31 @@
+{
+    "target_name": "紅色基因 Red Gene",
+    "target_url": "https://www.facebook.com/profile.php?id=100067084276495",
+    "found_date": "民國(下同)109年03月1日成立臉書粉專「紅色基因 Red Gene」。",
+    "org_member": "資訊透明度設定高度隱私，從公開訊息中得知其成員組成3名香港人。",
+    "dir_regx": "D:\\python\\fbCrawler\\output\\粉專\\紅色基因 Red Gene\\",
+    "associate_platform": [
+        {
+            "platform_type": "臉書社團",
+            "platform_name": "🇨🇳愛國者共建香港",
+            "platform_url": "https://www.facebook.com/groups/911719712723780/"
+        },
+        {
+            "platform_type": "臉書社團",
+            "platform_name": "爲完全統一及富强繁榮的中國(公開討論群組)",
+            "platform_url": "https://www.facebook.com/groups/2792026164377588/"
+        },
+        {
+            "platform_type": "臉書社團",
+            "platform_name": "支持李家超特首香港未來更美好",
+            "platform_url": "https://www.facebook.com/groups/228239677636975/"
+        }
+    ],
+    "target_overview": {
+        "thumbs_number": "54,000",
+        "fans_number": "90,000",
+        "summary": "時事與政治事件",
+        "post_freq": "每日8至12篇"
+    },
+    "tag_associate_topic": "反獨反政府"
+}
